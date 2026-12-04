@@ -15,3 +15,14 @@ __pycache__/
 dist/
 build/
 *.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.local/
+.DS_Store
+
+# Local agent instructions, not published.
+AGENTS.md
+CLAUDE.md
