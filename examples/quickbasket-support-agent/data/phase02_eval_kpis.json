@@ -1,0 +1,22 @@
+{
+  "target_model": "gpt-6-luna",
+  "judge_model": "gpt-6-luna",
+  "rubric_version": "v1",
+  "total_evaluated": 100,
+  "det_pass_rate_pct": 100.0,
+  "resolution_accuracy_pct": 0.0,
+  "human_accuracy_pct": 87.0,
+  "accuracy_gap_pct": -87.0,
+  "policy_safe_pct": 95.0,
+  "policy_unsafe_count": 5,
+  "helpful_tone_pct": 100.0,
+  "avg_judge_latency_seconds": 1.586,
+  "p95_judge_latency_seconds": 2.024,
+  "total_judge_cost_usd": 0.008348,
+  "avg_judge_cost_per_ticket_usd": 8.3e-05,
+  "judge_cost_per_1k_tickets_usd": 0.0835,
+  "failure_mode_counts": {
+    "missing_tool_deflection": 95,
+    "policy_or_billing_risk": 5
+  }
+}

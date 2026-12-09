@@ -1,0 +1,13 @@
+{
+  "total_tickets": 100,
+  "accuracy_pct": 87.0,
+  "incorrect_tickets": 13,
+  "total_handling_hours": 30.24,
+  "avg_wait_minutes": 30.35,
+  "p95_wait_minutes": 57.23,
+  "avg_handling_minutes": 18.14,
+  "avg_resolution_minutes": 48.49,
+  "total_cost": 7559.16,
+  "cost_per_ticket": 75.59,
+  "cost_per_correct_ticket": 86.89
+}
