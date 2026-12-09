@@ -1,0 +1,15 @@
+{
+  "model_name": "gpt-6-luna",
+  "total_tickets": 100,
+  "avg_latency_seconds": 1.312,
+  "p50_latency_seconds": 1.254,
+  "p95_latency_seconds": 1.929,
+  "max_latency_seconds": 2.296,
+  "avg_prompt_tokens": 39.7,
+  "avg_completion_tokens": 34.3,
+  "total_tokens": 7404,
+  "total_cost_usd": 0.002113,
+  "avg_cost_per_ticket_usd": 2.1e-05,
+  "cost_per_1k_tickets_usd": 0.0211,
+  "verified_accuracy_pct": null
+}
